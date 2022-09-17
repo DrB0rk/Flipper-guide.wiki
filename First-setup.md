@@ -38,3 +38,16 @@ Before you start, you should update your flipper to the newest stock firmware!
 4. Check that your SD card is working by selecting `Benchmark SD Card` and confirm the values are about the same as the pic below:
 
 ![bench](https://github.com/DrB0rk/Flipper-guide/blob/main/pics/sdbench.png)
+
+# Default button layout
+ 
+ 
+**UP:** Lock menu
+
+**RIGHT:** Passport
+
+**DOWN:** File browser
+
+**LEFT:** Favourite app
+
+**OK:** Main menu
