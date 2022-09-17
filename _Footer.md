@@ -3,5 +3,5 @@
 ___
 contact me if you have any questions! contact@borkelectronics.com
 
-Check out my [website](https://bork-electronics.com) 
-Join my [Discord](https://github.com/DrB0rk/Flipper-guide.wiki.git)
+- Check out my [website](https://bork-electronics.com) 
+- Join my [Discord](https://github.com/DrB0rk/Flipper-guide.wiki.git)
