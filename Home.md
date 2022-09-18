@@ -1,6 +1,6 @@
-Welcome to the Flipper-guide wiki!
+# Welcome to the Flipper-guide wiki!
 
-the place to learn about your flipper!
+### the place to learn about your flipper!
 
 this documentation will explain:
 
